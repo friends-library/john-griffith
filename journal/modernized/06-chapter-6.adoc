@@ -83,7 +83,7 @@ It was the 18th, about two o`'clock in the afternoon,
 before we got clear of Chesapeake bay; and having then a fine wind,
 we soon lost sight of land.
 
-We had been at sea but about four days, when he discovered a sail or two, who,
+We had been at sea but about four days, when we discovered a sail or two, who,
 by their motions, appeared very desirous to speak with us, which, at length,
 one of them belonging to Rhode Island effected, informing us,
 they were reduced to a very small quantity of provisions,
@@ -107,7 +107,7 @@ in which I could heartily join with them;
 rejoicing that we had not inhumanly turned them off without help.
 The master, to give him his due, handed to them pretty liberally;
 for which he charged what he thought proper, and took the master`'s draft for the money,
-on his owner in London, I spared them some out of my private stores,
+on his owner in London. I spared them some out of my private stores,
 for which I wanted no other pay, than the satisfaction of relieving their wants;
 being very glad I had been instrumental thereto.
 
@@ -136,7 +136,7 @@ Next day, the wind being against us, we made but little advantage of sailing.
 The 19th, about eight o`'clock at night, we came to an anchor in Falmouth harbor.
 Going on shore next day, we went to an inn in the town.
 Our kind hospitable friend, Joseph Tregelles, came and invited us to his house,
-where we had generous entertainment while we where at that place.
+where we had generous entertainment while we were at that place.
 I was several times at their meetings, both at Falmouth and Penryn,
 and had openness and good satisfaction.
 My worthy friends of that town, Andrew Hingeston and his wife and daughter,
@@ -324,7 +324,7 @@ for maintaining that work.
 So that, although things in that respect,
 through the unsoundness and lukewarmness of many professors, are now low,
 yet the Lord continues to be gracious,
-in affording us the blessed assistance of his holy Spirit,
+in affording us the blessed assistance of his Holy Spirit,
 both in our meetings for divine worship and those for discipline;
 whereby some are enabled in meekness to labor for maintaining his cause,
 notwithstanding the discouragement they meet with,
@@ -768,9 +768,7 @@ at Trawden; whom,
 for their tender regard to me when I wanted succour both for body and mind,
 I have heretofore had occasion to mention; as likewise the Ecroyd family.
 We greatly rejoiced in the opportunity of one another`'s
-company once mot their Quarterly Meeting,
-being accompanied by my friend Jonathan Raine.
-I was at the Monthly re; Truth having nearly united us in our former acquaintance.
+company once more; Truth having nearly united us in our former acquaintance.
 I stayed there something more than a week,
 attending several meetings there and at Marsden-height;
 at some of which the Lord was eminently with us, opening the wells of salvation,
@@ -780,7 +778,9 @@ and we took our leave of one another in a sweet sense
 of God`'s love uniting our hearts one to another.
 
 On second-day, the 1st of the tenth month, I set out for Lancaster,
-in order to be at Meeting there on third-day, where I had considerable service.
+in order to be at their Quarterly Meeting,
+being accompanied by my friend Jonathan Raine.
+I was at the Monthly Meeting there on third-day, where I had considerable service.
 Fourth-day in the morning, was held their meeting of ministers and elders;
 which was to comfort and edification.
 I found myself concerned to set forth the nature of true Gospel ministry;
@@ -852,7 +852,7 @@ I have touched the more closely on this head,
 being apprehensive the danger is very great to which the rising youth are exposed,
 by dwelling securely and at ease, as it were, in houses they have not built,
 and enjoying vineyards they never planted; for great are their advantages above others,
-if rightly improved`'; otherwise they must increase the weight of their condemnation.
+if rightly improved; otherwise they must increase the weight of their condemnation.
 I have often looked upon the mournful condition of
 those who trust in the religion of their education,
 to be aptly set forth in the holy Scriptures, by a hungry man dreaming that he eats,
@@ -898,7 +898,7 @@ and to set forth the nature of that faith which was once delivered to the saints
 and was their victory over the world and all the corruptions thereof.
 It works by love, to the purifying of the heart, and when the heart is made pure,
 we can see God.
-"`Blessed are the pure in heart, said Christ, for they shall see God.`"
+"`Blessed are the pure in heart,`" said Christ, "`for they shall see God.`"
 And his apostle said, "`By faith we come to see him that is invisible.`"
 It is plain from the holy Scripture, that it proceeds from the Holy Spirit in man;
 for it is the evidence of things not seen, and the substance of things hoped for.
@@ -1026,4 +1026,4 @@ when outwardly separated for his service sake.
 
 I was from home on this journey, about ten weeks and three days,
 in which time I traveled, by account, about seven hundred and sixty miles,
-and was at about fifty-five meetings.`'
+and was at about fifty-five meetings.
